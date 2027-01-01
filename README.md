@@ -25,7 +25,7 @@ git commit -m "feat(api): add JWT auth middleware and Books CRUD routes with lib
 git add frontend/
 git commit -m "feat(frontend): scaffold React app with 5 pages using React Router"
 
-git remote add origin https://github.com/YOUR-USERNAME/library-manager.git
+
 https://github.com/sameeraguduru12-byte/library-manager
 git push -u origin main
 # 📚 Library Manager
